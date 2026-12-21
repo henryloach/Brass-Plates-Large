@@ -1,12 +1,12 @@
 import { Font, FontDetails } from "./model"
 
 export const plateSizeX = 80.90
-export const plateSizeY = 16.60
+export const plateSizeY = 25.80
 export const bevelSize = 1.5
 
 export const wallThickness = 4.904 // 5 from SCAD
 
-export const numRows = 8
+export const numRows = 5
 export const numColumns = 2
 
 export const unitCellX = plateSizeX + wallThickness
@@ -21,37 +21,37 @@ export const fontMap: Record<Font, FontDetails> = {
     'Script': {
         'font-family': { 'web': 'Monotype Corsiva Regular', 'svg': 'Cursiv' },
         'font-style': 'regular',
-        'defaultSize': 7,
+        'defaultSize': 7 * 1.3,
         'baselineCorrection': 0.29
     },
     'Classic Script': {
         'font-family': { 'web': 'Dancing Script', 'svg': 'Dancing Script' },
         'font-style': 'regular',
-        'defaultSize': 7,
+        'defaultSize': 7 * 1.3,
         'baselineCorrection': 0.32
     },
     'Italic': {
         'font-family': { 'web': 'Gentium Book Plus', 'svg': 'Gentium Book Plus' },
         'font-style': 'italic',
-        'defaultSize': 6.5,
+        'defaultSize': 6.5 * 1.3,
         'baselineCorrection': 0.32
     },
     'Serif': {
         'font-family': { 'web': 'Merriweather', 'svg': 'Merriweather' },
         'font-style': 'regular',
-        'defaultSize': 5.5,
+        'defaultSize': 5.5 * 1.3,
         'baselineCorrection': 0.38
     },
     'Sans Serif': {
         'font-family': { 'web': 'Roboto Medium', 'svg': 'Roboto Medium' },
         'font-style': 'regular',
-        'defaultSize': 5.5,
+        'defaultSize': 5.5 * 1.3,
         'baselineCorrection': 0.37
     },
     'Handwritten': {
         'font-family': { 'web': 'Caveat', 'svg': 'Caveat' },
         'font-style': 'regular',
-        'defaultSize': 8,
+        'defaultSize': 8 * 1.3,
         'baselineCorrection': 0.32
     },
 }
